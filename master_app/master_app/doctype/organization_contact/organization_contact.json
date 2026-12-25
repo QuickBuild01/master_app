@@ -25,6 +25,7 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Designation",
+   "link_filters": "[[\"Designation\",\"is_active\",\"=\",1]]",
    "options": "Designation"
   },
   {

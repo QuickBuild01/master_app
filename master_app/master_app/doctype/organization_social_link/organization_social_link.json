@@ -14,6 +14,7 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Platform",
+   "link_filters": "[[\"Social Media Platform\",\"is_active\",\"=\",1]]",
    "options": "Social Media Platform",
    "reqd": 1
   },

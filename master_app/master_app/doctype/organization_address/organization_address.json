@@ -21,6 +21,7 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Address Type",
+   "link_filters": "[[\"Address Type\",\"is_active\",\"=\",1]]",
    "options": "Address Type",
    "reqd": 1
   },
