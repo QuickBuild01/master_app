@@ -98,6 +98,11 @@ app_license = "mit"
 # before_install = "master_app.install.before_install"
 # after_install = "master_app.install.after_install"
 
+# Migration
+# ------------
+
+after_migrate = ["master_app.setup.install.setup_master_data"]
+
 # Uninstallation
 # ------------
 
