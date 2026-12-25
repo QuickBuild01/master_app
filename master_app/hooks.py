@@ -101,7 +101,7 @@ app_license = "mit"
 # Migration
 # ------------
 
-after_migrate = ["master_app.setup.install.setup_master_data"]
+# after_migrate = ["master_app.setup.install.setup_master_data"]
 
 # Uninstallation
 # ------------
